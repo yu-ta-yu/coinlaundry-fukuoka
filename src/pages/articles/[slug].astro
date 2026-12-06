@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import FutonPrClick from "../../components/FutonPrClick.astro";
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
 
 export async function getStaticPaths() {
@@ -21,4 +22,5 @@ const { Content } = await article.render();
   ogImage={article.data.og_image}
 >
   <Content />
+  {article.slug === "fukuoka-coinlaundry-guide" && <FutonPrClick />}
 </ArticleLayout>

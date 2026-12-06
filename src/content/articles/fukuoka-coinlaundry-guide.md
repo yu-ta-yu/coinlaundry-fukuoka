@@ -66,7 +66,7 @@ description: "福岡市のコインランドリー5店舗を営業時間・布�
 
 敷布団を洗えるかは、機械の大きさだけでは判断できません。持ち込む前に、素材とサイズを店舗に伝えて確認しましょう。対象外だったり、持ち運びが難しかったりする場合は、敷布団1枚から頼める宅配クリーニングも選択肢です。申し込む前に、対象の素材・サイズ、追加送料を含めた総額、返却までの日数をご確認ください。
 
-**PR**：<a href="https://hb.afl.rakuten.co.jp/ichiba/59c3e06b.e6fd31eb.59c3e06c.933523bd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruarai%2F576741-1%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener">楽天市場で敷布団1枚の料金・受付条件を確認する</a>
+**PR**：<a href="https://hb.afl.rakuten.co.jp/ichiba/59c3e06b.e6fd31eb.59c3e06c.933523bd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruarai%2F576741-1%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener" data-measure-futon-pr>楽天市場で敷布団1枚の料金・受付条件を確認する</a>
 
 ### 決済方法
 現金のみの店舗、キャッシュレス（QR・電子マネー・専用アプリ）対応の店舗が混在しています。小銭を持たずに出かける場合は事前にアプリ対応可否を確認してください。

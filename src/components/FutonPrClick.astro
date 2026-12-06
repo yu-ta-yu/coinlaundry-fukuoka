@@ -1,0 +1,20 @@
+<script is:inline type="module">
+  const link = document.querySelector("a[data-measure-futon-pr]");
+  if (link) {
+    const record = (event) => {
+      if (!event.isTrusted || event.defaultPrevented || navigator.globalPrivacyControl === true || navigator.doNotTrack === "1") return;
+      if (!(event.type === "click" && event.button === 0) && !(event.type === "auxclick" && event.button === 1)) return;
+      // Never delay or modify navigation to the affiliate destination.
+      void fetch("/api/futon-pr-click", {
+        method: "POST",
+        credentials: "omit",
+        referrerPolicy: "no-referrer",
+        keepalive: true,
+      }).catch(() => {});
+    };
+    link.addEventListener("click", record);
+    link.addEventListener("auxclick", record);
+  }
+</script>
+
+<p class="last-verified">このPRリンクのクリック回数を集計しています。計測用のCookieや、利用者を識別する情報は保存しません。</p>
