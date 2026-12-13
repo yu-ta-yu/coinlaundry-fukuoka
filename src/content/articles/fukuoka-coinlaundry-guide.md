@@ -64,7 +64,13 @@ description: "福岡市のコインランドリー5店舗を営業時間・布�
 ### 布団・毛布対応の可否
 すべての店舗が布団の丸洗いに対応しているわけではありません。対応機種の有無、洗える布団の種類（羽毛/綿/こたつ布団など）は店舗によって差があるため、事前確認が必須です。
 
-敷布団を洗えるかは、機械の大きさだけでは判断できません。持ち込む前に、素材とサイズを店舗に伝えて確認しましょう。対象外だったり、持ち運びが難しかったりする場合は、敷布団1枚から頼める宅配クリーニングも選択肢です。申し込む前に、対象の素材・サイズ、追加送料を含めた総額、返却までの日数をご確認ください。
+敷布団を洗えるかは、機械の大きさだけでは判断できません。持ち込む前に、素材とサイズを店舗に伝えて確認しましょう。
+
+**敷布団を運べない場合：宅配1枚の確認ポイント**
+
+- **料金：** 楽天の掲載例は1枚14,080円・送料無料表示（2026年12月13日、配送先を福岡県に設定して確認）。布団が指定の袋に収まらない場合などは別料金がかかるため、注文前に最新の総額を確認してください。
+- **受付条件：** 四つ折りにできないダブルや、低反発マットレスは対象外です。素材や折りたたんだ寸法が不明なら、先に販売店へ確認してください。
+- **返却日：** 販売店の案内では集荷キットの到着だけで2〜5日。その後に布団を送り、洗って返送されます。布団が戻るまでの日数は確認できていないため、使いたい日が決まっている場合は申し込み前に販売店へご確認ください。
 
 **PR**：<a href="https://hb.afl.rakuten.co.jp/ichiba/59c3e06b.e6fd31eb.59c3e06c.933523bd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruarai%2F576741-1%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="sponsored nofollow noopener" data-measure-futon-pr>楽天市場で敷布団1枚の料金・受付条件を確認する</a>
 
