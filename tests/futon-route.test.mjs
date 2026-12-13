@@ -5,7 +5,7 @@ import { chooseFutonRoute } from "../src/lib/futon-route.mjs";
 for (const [item, care, carry, expected] of [
   ["duvet", "machine", "yes", "store"],
   ["futon", "machine", "yes", "dedicated"],
-  ["futon", "wash-only", "yes", "dedicated"],
+  ["futon", "wash-only", "yes", "wash-only"],
   ["duvet", "wash-only", "yes", "wash-only"],
   ["futon", "machine", "no", "delivery"],
   ["duvet", "machine", "no", "cleaner"],

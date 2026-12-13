@@ -6,7 +6,7 @@ export function chooseFutonRoute({ item, care, carry }) {
 
   if (item === "unknown" || care === "check") return "confirm";
   if (carry === "no") return item === "futon" ? "delivery" : "cleaner";
-  if (item === "futon") return "dedicated";
   if (care === "wash-only") return "wash-only";
+  if (item === "futon") return "dedicated";
   return "store";
 }
