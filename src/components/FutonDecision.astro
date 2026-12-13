@@ -1,0 +1,120 @@
+---
+const guide = "/articles/fukuoka-coinlaundry-futon/";
+const careGuide = guide + "#布団を持ち込む前のチェック洗える表示だけで決めない";
+---
+<section class="futon-picker" id="futon-decision" aria-labelledby="futon-decision-title">
+  <p class="eyebrow">持って出かける前に</p>
+  <h2 id="futon-decision-title">この布団、どう洗う？</h2>
+  <p class="intro">布団の種類・洗濯表示・運べるかを選ぶと、先に確認することが分かります。</p>
+  <form data-futon-form hidden>
+    <div class="fields">
+      <label>布団の種類
+        <select name="item" required>
+          <option value="">選んでください</option>
+          <option value="duvet">掛布団</option>
+          <option value="futon">敷布団</option>
+          <option value="unknown">分からない</option>
+        </select>
+      </label>
+      <label>タグの洗濯・乾燥表示
+        <select name="care" required>
+          <option value="">選んでください</option>
+          <option value="machine">洗濯機も回転式乾燥機も可</option>
+          <option value="wash-only">洗濯機は可、回転式乾燥は不可・不明</option>
+          <option value="check">洗濯機は不可・不明（手洗いのみ含む）</option>
+        </select>
+      </label>
+      <label>お店まで運べますか？
+        <select name="carry" required>
+          <option value="">選んでください</option>
+          <option value="yes">運べる</option>
+          <option value="no">運ぶのが難しい</option>
+        </select>
+      </label>
+    </div>
+    <button type="submit">次にすることを見る</button>
+    <p class="note">入力は保存・送信しません。来店前に布団メーカーとお店の案内をご確認ください。</p>
+  </form>
+
+  <div class="answers">
+    <section data-futon-result="store" hidden>
+      <h3 tabindex="-1">持ち込み候補を確認</h3>
+      <p>洗濯表示が両方可でも、素材・縫い方・サイズによって対象外があります。候補は姪浜のBalukoなど。羽毛の専用コースも、追加乾燥・待ち時間を見込んでください。</p>
+      <p><a href={guide + "#姪浜店へ布団を運ぶ前に"}>姪浜店の条件・機械の写真を見る</a> ／ <a href="#基本情報比較テーブル">ほかの候補を比較する</a></p>
+    </section>
+    <section data-futon-result="dedicated" hidden>
+      <h3 tabindex="-1">先に敷布団の専用設備を確認</h3>
+      <p>大型機があるだけでは敷布団を洗えるとは限りません。住吉店の公式価格表では敷ふとん専用コースなし。出発前にお店へ「素材・サイズ・厚み・乾燥表示」を伝え、洗濯と乾燥の両方を確認してください。</p>
+      <p><a href={careGuide}>敷布団を持ち込む前の確認手順を見る</a></p>
+    </section>
+    <section data-futon-result="wash-only" hidden>
+      <h3 tabindex="-1">洗う前に、乾かし方を確認</h3>
+      <p>回転式乾燥が不可・不明なら、洗濯乾燥の一体コースは選ばず、メーカー表示に沿って中まで乾かせるか先に確認してください。難しければクリーニング店に相談する方が安心です。</p>
+      <p><a href={careGuide}>洗濯・乾燥表示の確認手順を見る</a></p>
+    </section>
+    <section data-futon-result="confirm" hidden>
+      <h3 tabindex="-1">いったん持ち込まず、タグの確認から</h3>
+      <p>洗濯機が不可、手洗いのみ、タグや種類が不明なら、機械の容量だけで決めないでください。タグの写真を撮り、メーカーやクリーニング店に「素材・サイズ・洗濯表示」を伝えるのが次の一手です。</p>
+      <p><a href={careGuide}>持ち込む前のチェックを読む</a></p>
+    </section>
+    <section data-futon-result="cleaner" hidden>
+      <h3 tabindex="-1">持ち運ばずに頼める方法を確認</h3>
+      <p>クリーニング店の集配や、掛布団を扱う宅配サービスを確認してください。素材・サイズだけでなく、送料込みの総額と返却日を先に比べると選びやすくなります。</p>
+      <p><a href={careGuide}>依頼前に確認する項目を見る</a></p>
+    </section>
+    <section data-futon-result="delivery" hidden>
+      <h3 tabindex="-1">敷布団を運べないなら、集配を候補に</h3>
+      <p>近くのクリーニング店に集配があるか、敷布団を受け付ける宅配サービスがあるかを確認。素材・サイズ・折りたたみ条件、送料込みの総額、返却日を比べてから選んでください。</p>
+      <p><a href="#布団毛布対応の可否">比較記事内の宅配候補（PRあり）を見る</a></p>
+    </section>
+  </div>
+
+  <noscript><p>洗濯表示と店舗の対応を確認し、運べない場合は集配も検討してください。<a href={careGuide}>持ち込む前の確認手順を見る</a></p></noscript>
+</section>
+
+<script>
+  import { chooseFutonRoute } from "../lib/futon-route.mjs";
+  const root = document.querySelector("#futon-decision");
+  const form = root?.querySelector<HTMLFormElement>("[data-futon-form]");
+  if (root && form) {
+    const answers = root.querySelectorAll<HTMLElement>("[data-futon-result]");
+    const clear = () => { answers.forEach((answer) => { answer.hidden = true; }); };
+    form.addEventListener("change", clear);
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const values = new FormData(form);
+      const route = chooseFutonRoute({
+        item: values.get("item"), care: values.get("care"), carry: values.get("carry"),
+      });
+      clear();
+      const answer = Array.from(answers).find((candidate) => candidate.dataset.futonResult === route);
+      if (answer) {
+        answer.hidden = false;
+        answer.querySelector("h3")?.focus();
+      }
+    });
+    form.hidden = false;
+  }
+</script>
+
+<style>
+  .futon-picker { background: #edf6f3; border: 1px solid #b8d4c9; border-radius: 1rem; color: #153931; padding: clamp(1rem, 3vw, 1.6rem); margin: 0 0 2rem; }
+  .futon-picker [hidden] { display: none !important; }
+  .eyebrow { font-size: .78rem; font-weight: 700; margin: 0 0 .25rem; }
+  .futon-picker h2 { color: inherit; line-height: 1.3; margin: 0 0 .5rem; }
+  .intro { margin: 0 0 1rem; }
+  .fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+  label { min-width: 0; font-size: .9rem; font-weight: 700; }
+  select { display: block; width: 100%; min-height: 2.8rem; padding: .4rem; margin-top: .25rem; border: 1px solid #72968b; border-radius: .45rem; background: #fff; color: #153931; font: inherit; font-size: 1rem; }
+  button { min-height: 2.8rem; margin-top: .85rem; padding: .5rem 1rem; border: 0; border-radius: .45rem; background: #176052; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+  .note { font-size: .81rem; margin: .6rem 0 0; }
+  .answers section { background: #fff; border-left: 3px solid #176052; border-radius: .25rem; padding: .9rem; margin-top: .9rem; }
+  .answers h3 { margin: 0 0 .4rem; font-size: 1.07rem; scroll-margin-top: 1rem; }
+  .answers p { margin: 0 0 .45rem; }
+  .answers p:last-child { margin-bottom: 0; }
+  .futon-picker a { color: #145749; text-decoration: underline; }
+  @media (max-width: 42rem) {
+    .fields { grid-template-columns: 1fr; }
+    button { width: 100%; }
+  }
+</style>
